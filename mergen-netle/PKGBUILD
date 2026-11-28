@@ -1,4 +1,4 @@
-pkgname=ip-os-detector
+pkgname=netle
 pkgver=1.0
 pkgrel=1
 pkgdesc="IP operating system information lookup"
