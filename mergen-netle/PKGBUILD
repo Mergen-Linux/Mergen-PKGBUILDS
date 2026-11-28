@@ -5,10 +5,10 @@ pkgdesc="IP operating system information lookup"
 arch=('any')
 license=('MIT')
 depends=('python' 'python-requests')
-source=('ip-os-detector.py')
+source=('netle.py')
 sha256sums=('SKIP')
 
 package() {
-    install -Dm755 "$srcdir/ip-os-detector.py" \
-        "$pkgdir/usr/bin/ip-os-detector"
+    install -Dm755 "$srcdir/netle.py" \
+        "$pkgdir/usr/bin/netle"
 }
