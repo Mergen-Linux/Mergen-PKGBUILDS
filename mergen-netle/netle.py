@@ -29,7 +29,7 @@ def detect(ip):
 
 if __name__ == "__main__":
     if len(sys.argv) != 2:
-        print("Kullanım: ip-os-detector <IP>")
+        print("Kullanım: netle <IP>")
         sys.exit(1)
 
     detect(sys.argv[1])
