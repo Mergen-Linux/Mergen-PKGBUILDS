@@ -11,12 +11,15 @@ def detect(ip):
         print("Geçersiz IP adresi!")
         return
 
-    url = f"https://ipapi.co/{ip}/json/"
+    url = f"https://ipwho.is/{ip}"
 
     try:
         response = requests.get(url, timeout=10)
         response.raise_for_status()
         data = response.json()
+        if not data.get("success", False):
+            print("IP bilgisi alınamadı.")
+            return
 
         print(f"\nIP: {ip}")
         print(f"Ülke: {data.get('country_name', 'Bilinmiyor')}")
